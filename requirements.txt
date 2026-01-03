@@ -1,0 +1,13 @@
+langgraph==0.6.7
+mcp==1.15.0
+langchain-mcp-adapters==0.1.10
+langchain==0.3.27
+langchain-google-genai==2.1.12
+langchain-community==0.3.30
+python-dotenv==1.1.1
+fastapi==0.117.1
+uvicorn==0.37.0
+python-dateutil==2.9.0.post0
+cloudscraper==1.2.71
+websockets==15.0.1
+pymongo==4.15.1

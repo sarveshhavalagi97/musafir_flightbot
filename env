@@ -1,0 +1,3 @@
+MONGODB_URI=""
+GOOGLE_API_KEY=""
+API_BASE="https://saas.qa.api.musafirbiz.com/api/v1"
